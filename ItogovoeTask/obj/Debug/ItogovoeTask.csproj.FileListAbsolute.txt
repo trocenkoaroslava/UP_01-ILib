@@ -1,0 +1,10 @@
+C:\Users\admin\Desktop\ClassLibrary\ItogovoeTask\obj\Debug\ItogovoeTask.csproj.AssemblyReference.cache
+C:\Users\admin\Desktop\ClassLibrary\ItogovoeTask\obj\Debug\ItogovoeTask.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\ClassLibrary\ItogovoeTask\bin\Debug\ItogovoeTask.exe.config
+C:\Users\admin\Desktop\ClassLibrary\ItogovoeTask\bin\Debug\ItogovoeTask.exe
+C:\Users\admin\Desktop\ClassLibrary\ItogovoeTask\bin\Debug\ItogovoeTask.pdb
+C:\Users\admin\Desktop\ClassLibrary\ItogovoeTask\bin\Debug\ClassLibrary.dll
+C:\Users\admin\Desktop\ClassLibrary\ItogovoeTask\bin\Debug\ClassLibrary.pdb
+C:\Users\admin\Desktop\ClassLibrary\ItogovoeTask\obj\Debug\Itogovoe.04EBB8AA.Up2Date
+C:\Users\admin\Desktop\ClassLibrary\ItogovoeTask\obj\Debug\ItogovoeTask.exe
+C:\Users\admin\Desktop\ClassLibrary\ItogovoeTask\obj\Debug\ItogovoeTask.pdb
